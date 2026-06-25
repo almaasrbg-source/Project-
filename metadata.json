@@ -1,0 +1,6 @@
+{
+  "name": "Café Promotion Customizer",
+  "description": "Design, customize, and export premium coffee shop social media promotion posts with AI-generated captions and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
